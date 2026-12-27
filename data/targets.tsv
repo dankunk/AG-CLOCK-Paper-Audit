@@ -1,0 +1,20 @@
+label	uniprot	role	note
+AgCLK-1 (paper)	A0AAU8BD58	paper	GenBank OR160346 / XCD14292.1; actually a Takeout/JHBP protein
+AgCLK-2 (paper)	A0AAU8BDF5	paper	GenBank OR160347 / XCD14293.1; actually a Takeout/JHBP protein
+AgCLK-2 genome model	A0A9P0JCB8	same_gene	APHIGO_LOCUS9952 (ENA OU899037, chromosome 4); same gene as AgCLK-2 but N-terminally truncated (182 aa = AgCLK-2 residues 67-248, identical). The RefSeq model of this gene, XP_027849189.2, is identical to AgCLK-2
+AgCLK-1 genome model	A0A9P0JFT8	same_gene	APHIGO_LOCUS9951 (ENA OU899037); same gene as AgCLK-1 (269/270 identical; Val9Leu in the signal peptide). The RefSeq model of this gene, XP_027849190.1 (LOC114128807), is identical to AgCLK-1 and shares its UniProt entry
+AgTIM-1 (paper)	A0AAU8BEH4	paper	GenBank OR160348 / XCD14294.1; actually TIPIN
+AgTIM-2 (paper)	A0AAU8BDG6	paper	GenBank OR160349 / XCD14295.1; actually TIMEOUT
+AgCLOCK (true)	A0A9P0IXZ3	true	APHIGO_LOCUS5005; RefSeq XP_027851636.1 (LOC114130778)
+AgCYCLE (true)	A0A9P0IUP0	true	APHIGO_LOCUS3222
+AgPERIOD (true)	A0A9P0NSS2	true	APHIGO_LOCUS11643
+AgTIMELESS (true)	A0A9P0J689	true	tim, LOC114119016; RefSeq XP_050063593.1 (circadian TIMELESS; see logs/timeless_crosscheck.log)
+AgTIMEOUT	A0A9P0IN11	paralog	APHIGO_LOCUS1; UniProt name "Protein timeless" but PANTHER SF4 (TIMEOUT); same family as paper AgTIM-2
+Dmel CLOCK	O61735	ref	Drosophila melanogaster Clk
+Dmel TAKEOUT	Q9VBV3	ref	Drosophila melanogaster to
+Dmel TIMELESS	P49021	ref	Drosophila melanogaster tim
+Dmel TIMEOUT	Q8INH7	ref	Drosophila melanogaster timeout
+Mmus TIMELESS	Q9R1X4	ref	Mouse Timeless (ortholog of insect timeout/tim-2)
+Mmus TIPIN	Q91WA1	ref	Mouse Tipin
+Hsap TIMELESS	Q9UNS1	ref	Human TIMELESS (ortholog of insect timeout/tim-2)
+Hsap TIPIN	Q9BVW5	ref	Human TIPIN

@@ -1,0 +1,10 @@
+AgCLK-1    on OR160346.1 (AgCLK-1): F at 88, R(rc) at 206, product 138 bp
+AgCLK-2    on OR160347.1 (AgCLK-2): F at 230, R(rc) at 383, product 173 bp
+AgTIM-1    on OR160348.1 (AgTIM-1): F at 453, R(rc) at 579, product 146 bp
+AgTIM-2    on OR160349.1 (AgTIM-2): F at 144, R(rc) at 287, product 163 bp
+dsAgCLK-1  on OR160346.1 (AgCLK-1): F at 274, R(rc) at 735, product 481 bp
+
+dsAgCLK-1 amplicon length: 481
+Transcripts sharing >=1 exact 21-mer with dsAgCLK-1 amplicon: 1
+   461 XM_027993389.2  PREDICTED: Aphis gossypii uncharacterized LOC114128807 (LOC114128807), mRNA
+Hits on true Clock transcripts: 0

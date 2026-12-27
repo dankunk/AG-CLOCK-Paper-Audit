@@ -1,0 +1,296 @@
+LOCUS       OR160346                 813 bp    mRNA    linear   INV 03-JUL-2024
+DEFINITION  Aphis gossypii clock-controlled 1 mRNA, complete cds.
+ACCESSION   OR160346
+VERSION     OR160346.1
+KEYWORDS    .
+SOURCE      Aphis gossypii (cotton aphid)
+  ORGANISM  Aphis gossypii
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Paraneoptera; Hemiptera; Sternorrhyncha; Aphidomorpha; Aphidoidea;
+            Aphididae; Aphidini; Aphis; Aphis.
+REFERENCE   1  (bases 1 to 813)
+  AUTHORS   Liu,W., Yu,Q., Wang,C., Zhu,X., Wang,L., Zhang,K., Li,D., Ji,J.,
+            Luo,J., Cui,J. and Gao,X.
+  TITLE     Silencing the rhythm gene AgCLK-1 reduced feeding of Aphis gossypii
+  JOURNAL   Int J Biol Macromol 254, 127777 (2024)
+  REMARK    DOI: 10.1016/j.ijbiomac.2023.127777
+REFERENCE   2  (bases 1 to 813)
+  AUTHORS   Liu,W.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (20-JUN-2023) Plant Protection Department, nstitute of
+            Cotton Research, Chinese Academy of Agricultural Sciences, No. 38,
+            Huanghe Road, Anyang 455000, China
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: Trinity v. 2019
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..813
+                     /organism="Aphis gossypii"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:80765"
+     CDS             1..813
+                     /codon_start=1
+                     /product="clock-controlled 1"
+                     /protein_id="XCD14292.1"
+                     /translation="MHSKTIKSVMTAVVLAAIVCAAAAKPAKTSRLAKYATLCKLSDP
+                     KLSLCLTTLMKDILKHSKAGIPELNIPTLEPFIIPEIDLKIFQGLGATIFGGTVQRSD
+                     KSKAFARNLIIHHSSEFDIHDLKVDINKNEFFIDLSFPKLEMEGEYDVNLIMFNMPIK
+                     STGPVFINATDIAVKATLNGKTVKRKSETLLLFDSIDIKVDFKDYSISIQNLFKKDQN
+                     LNRALNDLIKSQKAELRKLTMPMIEELAGKMVLSMINQILTGLPIEEIFVTE"
+ORIGIN      
+        1 atgcactcca agactatcaa gtccgtgatg acagccgtag tgctggcggc catcgtctgc
+       61 gcggctgcgg caaagcccgc gaaaaccagc agactggcta agtacgcgac gttatgcaag
+      121 ctttcagacc caaaattaag cttatgtttg actaccctaa tgaaggatat tttaaagcac
+      181 tccaaagcag gtatacctga acttaacata cccacgttgg aaccatttat cattccggaa
+      241 attgatctaa aaatattcca aggattaggt gctactattt tcggtggcac ggttcaaaga
+      301 tccgataaat ccaaagcatt tgcacgtaat ttaattattc atcattcatc tgaattcgat
+      361 attcacgacc ttaaggtgga tatcaataag aacgaattct tcatcgacct tagttttcca
+      421 aaacttgaaa tggaaggaga gtatgatgta aatttaatta tgtttaatat gccaattaaa
+      481 agcacaggac ctgtattcat aaatgccact gacattgcag tcaaagctac attgaatggc
+      541 aaaacggtta aaaggaagtc cgagactctt ttattgttcg acagcattga catcaaagtt
+      601 gactttaaag attactcaat atcgattcaa aatttgttca agaaagatca aaacctaaac
+      661 agagcattga atgatttgat aaaaagccaa aaagctgagt taagaaaact aacgatgcca
+      721 atgatcgaag aactagccgg taaaatggtg ctctctatga taaatcaaat tttgaccggt
+      781 ttacctattg aggaaatatt tgtaacagag tag
+//
+
+LOCUS       OR160347                 747 bp    mRNA    linear   INV 03-JUL-2024
+DEFINITION  Aphis gossypii clock-controlled 2 mRNA, complete cds.
+ACCESSION   OR160347
+VERSION     OR160347.1
+KEYWORDS    .
+SOURCE      Aphis gossypii (cotton aphid)
+  ORGANISM  Aphis gossypii
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Paraneoptera; Hemiptera; Sternorrhyncha; Aphidomorpha; Aphidoidea;
+            Aphididae; Aphidini; Aphis; Aphis.
+REFERENCE   1  (bases 1 to 747)
+  AUTHORS   Liu,W., Yu,Q., Wang,C., Zhu,X., Wang,L., Zhang,K., Li,D., Ji,J.,
+            Luo,J., Cui,J. and Gao,X.
+  TITLE     Silencing the rhythm gene AgCLK-1 reduced feeding of Aphis gossypii
+  JOURNAL   Int J Biol Macromol 254, 127777 (2024)
+  REMARK    DOI: 10.1016/j.ijbiomac.2023.127777
+REFERENCE   2  (bases 1 to 747)
+  AUTHORS   Liu,W.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (20-JUN-2023) Plant Protection Department, nstitute of
+            Cotton Research, Chinese Academy of Agricultural Sciences, No. 38,
+            Huanghe Road, Anyang 455000, China
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: Trinity v. 2019
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..747
+                     /organism="Aphis gossypii"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:80765"
+     CDS             1..747
+                     /codon_start=1
+                     /product="clock-controlled 2"
+                     /protein_id="XCD14293.1"
+                     /translation="MANSSYATIIIMVLCVNNVFSKLKPIPDYLHICRRSNPDIPKCI
+                     IESAYSLRSKLAEGIPEFDVAPMDPMLINTLIPTNGNGLKIETTNLLVTGTSNFTITH
+                     LIADIDKQKYNFQVRFPHMHVMGNYSIDGQIARMVIKGRGDFDLDIYGVKCNVSLLGN
+                     VIDIDGLNYIRFHHISLRIAINRGSIELRNLFGGDKNLGEVLNLAINANFVMFFMELR
+                     PIIQKVLEEFVLDTVEKLTQHFTYEQLFPD"
+ORIGIN      
+        1 atggcaaatt cttcgtatgc caccattatt attatggttt tgtgtgtaaa taatgttttt
+       61 tcaaaattga agcctatacc cgattactta catatttgcc gccgttcaaa tccggacatt
+      121 ccaaaatgta ttatagaatc agcatattct ttaagatcta aacttgctga aggaattccc
+      181 gaatttgacg ttgcccctat ggacccaatg ttgattaata cacttattcc gacgaatgga
+      241 aacgggttga aaatagagac caccaattta ttagtcactg gaaccagtaa tttcaccatt
+      301 actcatctca tagctgacat agacaaacag aaatataatt tccaagtgag attccctcac
+      361 atgcatgtaa tgggtaatta cagtatcgat ggccaaatcg cgagaatggt catcaaaggt
+      421 cgaggagatt tcgatttgga catatatggg gtgaaatgca atgtatcgtt actgggaaac
+      481 gtaatcgata ttgacggttt gaattatata cgtttccatc atatatcgct tagaatcgca
+      541 ataaacagag gcagtataga actgagaaat ttattcggcg gtgataaaaa cttaggtgaa
+      601 gtactcaatt tggctataaa tgccaatttt gttatgtttt tcatggagct caggccaatt
+      661 attcaaaaag tacttgaaga gttcgtgtta gacactgtgg aaaagcttac gcaacacttt
+      721 acctacgaac aactatttcc agattaa
+//
+
+LOCUS       OR160348                 684 bp    mRNA    linear   INV 03-JUL-2024
+DEFINITION  Aphis gossypii timeless-interesting 1 mRNA, complete cds.
+ACCESSION   OR160348
+VERSION     OR160348.1
+KEYWORDS    .
+SOURCE      Aphis gossypii (cotton aphid)
+  ORGANISM  Aphis gossypii
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Paraneoptera; Hemiptera; Sternorrhyncha; Aphidomorpha; Aphidoidea;
+            Aphididae; Aphidini; Aphis; Aphis.
+REFERENCE   1  (bases 1 to 684)
+  AUTHORS   Liu,W., Yu,Q., Wang,C., Zhu,X., Wang,L., Zhang,K., Li,D., Ji,J.,
+            Luo,J., Cui,J. and Gao,X.
+  TITLE     Silencing the rhythm gene AgCLK-1 reduced feeding of Aphis gossypii
+  JOURNAL   Int J Biol Macromol 254, 127777 (2024)
+  REMARK    DOI: 10.1016/j.ijbiomac.2023.127777
+REFERENCE   2  (bases 1 to 684)
+  AUTHORS   Liu,W.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (20-JUN-2023) Plant Protection Department, nstitute of
+            Cotton Research, Chinese Academy of Agricultural Sciences, No. 38,
+            Huanghe Road, Anyang 455000, China
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: Trinity v. 2019
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..684
+                     /organism="Aphis gossypii"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:80765"
+     CDS             1..684
+                     /codon_start=1
+                     /product="timeless-interesting 1"
+                     /protein_id="XCD14294.1"
+                     /translation="MDDFDDNDFDNLVEGRLDEDVDDKYLEPQDRDDEQEQNEEKRIV
+                     PVKIRVRNPQPKLNAERLRGPRGLSVLPTWFDTIELKGKGHESEDLNAVINRLEQWTH
+                     RLFPRYTFDDSIDKLENLGKKNEVKVLLKRIRMDLDSNDYVSQVEDEEVEPSPPQIDA
+                     FDRIANTVDIFPVTSTPSVSSTGLTEEQRQRMMRNRMLAEERRQAKIRARQEQDVKAT
+                     LNTDSVSIG"
+ORIGIN      
+        1 atggacgatt ttgacgacaa cgatttcgac aatttggtcg aaggccgtct cgacgaagat
+       61 gtcgacgata aatatttgga gccacaggac cgcgacgacg aacaagaaca aaatgaggaa
+      121 aaaaggattg ttccagtgaa gatacgtgtg aggaatccac aacccaaatt gaatgccgaa
+      181 aggttacgag gtcctcgtgg gttatctgta cttccaacat ggttcgatac cattgagttg
+      241 aaaggcaaag gtcatgaatc agaagatctc aatgctgtca taaaccgtct agaacaatgg
+      301 actcatagat tatttcctcg gtatacattt gatgattcta ttgataagtt agagaactta
+      361 ggcaaaaaaa atgaagttaa agtgttgttg aaacgaataa ggatggattt agatagtaat
+      421 gattatgtat cacaagttga ggatgaagag gttgaaccat caccccctca gattgatgca
+      481 tttgatagga ttgctaacac tgtagatata ttccctgtga cgtctactcc aagtgtcagt
+      541 agcactggat taactgaaga acaaagacaa aggatgatgc gtaaccgaat gttggctgag
+      601 gaaagacgac aagccaaaat tagagctcgt caagaacaag atgtaaaagc caccttaaat
+      661 actgattctg tatctattgg ttaa
+//
+
+LOCUS       OR160349                3786 bp    mRNA    linear   INV 03-JUL-2024
+DEFINITION  Aphis gossypii timeless 2 mRNA, complete cds.
+ACCESSION   OR160349
+VERSION     OR160349.1
+KEYWORDS    .
+SOURCE      Aphis gossypii (cotton aphid)
+  ORGANISM  Aphis gossypii
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Altocrustacea;
+            Allotriocarida; Hexapoda; Insecta; Pterygota; Neoptera; Eumetabola;
+            Paraneoptera; Hemiptera; Sternorrhyncha; Aphidomorpha; Aphidoidea;
+            Aphididae; Aphidini; Aphis; Aphis.
+REFERENCE   1  (bases 1 to 3786)
+  AUTHORS   Liu,W., Yu,Q., Wang,C., Zhu,X., Wang,L., Zhang,K., Li,D., Ji,J.,
+            Luo,J., Cui,J. and Gao,X.
+  TITLE     Silencing the rhythm gene AgCLK-1 reduced feeding of Aphis gossypii
+  JOURNAL   Int J Biol Macromol 254, 127777 (2024)
+  REMARK    DOI: 10.1016/j.ijbiomac.2023.127777
+REFERENCE   2  (bases 1 to 3786)
+  AUTHORS   Liu,W.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (20-JUN-2023) Plant Protection Department, nstitute of
+            Cotton Research, Chinese Academy of Agricultural Sciences, No. 38,
+            Huanghe Road, Anyang 455000, China
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: Trinity v. 2019
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..3786
+                     /organism="Aphis gossypii"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:80765"
+     CDS             1..3786
+                     /codon_start=1
+                     /product="timeless 2"
+                     /protein_id="XCD14295.1"
+                     /translation="MALVHAELTATCNSLGYAGPEKYCIDPQCSEAVRDLIKFLRRDG
+                     DDHEIRRHLGTANIVETDLLPILIEYSNNLDLFDLIIRLLVNLTTPALLIYNEQPPTE
+                     KTQSQYYLQIVSHLQKYKRAFTDVNVWNVIVNKLAKVIQAEYHEKGEEKVLSTVRLLI
+                     LVRNILHVPADNDAECRPDNDANLHDQVLWAMHQSQLIDIIMYIACSVNEEQYYLHAL
+                     EIISLMLRDQKASELANASINRTETEKQRDEHELKIVLDKERKEKMDKLKKYSGSRHS
+                     KFGGRFVVSGMKSIGENEMVVSSMTSNINKAFDRYKKPLKTPRNRLPLRDVGVERKSA
+                     FSVRLFLKEFCVEFLYGAYNMLMKHVREILVRSKGQPNDESYYFWAIQFFMEFNRNYK
+                     FEIKLVSETMALNIFHFVQERIEESREKLITDKKKIPIWSKRMHLGLKAYKELMETLL
+                     VMYQSKNPTLESSARTILTNLFYMVEYRDLLLGLLNLYDEVKFSRMYLKDVIETNHIF
+                     MKLLEHLGKKQRNLIVQCKSKKKTYKKSKTATQVTPENDDSMWNNFSTNLKEIIQIHE
+                     QVNVIEARPYDPISEVPMEDQKVETMQRIQMHLRNKRLEESVQLLRASREVWPEDSYF
+                     GKPGLNSDDELDILKQIFFADLGTLTGYDENITESINLNDTENINVDEEEEDCEEDSS
+                     QIRTEETNFEFLDFVKKFAKPKILQSCCQLLKEFDTNSTYTNHAIVKLLHRITYDCKY
+                     SALMFQASVFRVFQKIFSSKNPNHKELKHFAIFIMRKFTEVAKKNKKVFVELLFWKDL
+                     KVAYEIEEGYDADQKTKTTNWNEEQEDELHRLHQEYAQDMPDEDEVAWICKNLIRQDR
+                     SKISIIKKLKQLDIIPIRKTKRMVREFSEAEIVQITQIFQEFKDATCPINSIMNKLDV
+                     KRPKNHIIDKILELGLIRDRKELLKKKSKDSNKSIKNQNQSSDESNDDLDLDYDTEPT
+                     YHSLTSVYVLNSIKKIINKDMKTALLWLIESLDEAVDDLDVDESDIPLLPLSDECMTA
+                     VNDVDFQDMMQILGLHRPSSIQETYWRIPGRWQANDIHQRSTAIKNVIEGNFVTDETN
+                     TTYKVDDSSDEDVGTTFDRIRKSLAQNSVNDDQEIINTKLNNSHYKNSDVEDNVTPIK
+                     VLLDTSGNNISGHSFSIKQLLEDSDEDDLEKSIVSMKKRKAVLEDSDEEDEEAIPNQK
+                     ISNHIILEQVDSDKDGSDKEGFDETHKRKSSLTNSDSEEEIGGFIKKTKYFINDDSD"
+ORIGIN      
+        1 atggcattag ttcatgctga actgactgcc acttgcaatt cattaggata tgcaggacct
+       61 gaaaagtatt gcattgatcc acaatgttca gaggctgttc gtgatctgat caagttttta
+      121 agacgcgatg gtgatgacca tgaaatccgt cgccatcttg gaacagcaaa tattgtggaa
+      181 actgatttat tgccaatact cattgaatac tcaaacaatt tagatttgtt tgatttgatc
+      241 atacggttgt tagttaatct tacaacaccc gcattattga tttataatga acagccaccc
+      301 actgagaaaa cacaaagcca atattacttg caaatagtgt cgcacctaca aaaatataaa
+      361 cgagcattta cagatgtcaa tgtctggaat gtaatagtga ataaattggc aaaagtcata
+      421 caggcagagt accatgagaa gggagaagaa aaagtattgt ctacagtgag acttcttatt
+      481 ttagttcgaa atatacttca tgtgcctgcg gataatgatg ctgagtgtag acctgacaat
+      541 gatgcaaatt tacatgatca agtcttgtgg gcaatgcatc agagtcaact cattgatatc
+      601 atcatgtata tagcatgttc agttaatgaa gaacagtatt atttacatgc attagaaatt
+      661 atttcactta tgcttcgaga tcaaaaagca tcagaacttg caaatgcatc aatcaatcgc
+      721 actgagactg aaaaacagag agatgaacat gaacttaaaa tagtattgga taaagaacga
+      781 aaagaaaaga tggataagct taaaaagtat agtggatcac gccactcaaa gtttggtggc
+      841 cgatttgttg tttctggtat gaaatcaatt ggtgaaaacg aaatggttgt ttcatcaatg
+      901 acatctaaca taaataaagc ttttgaccgt tacaagaaac ctcttaagac tcctcgtaat
+      961 agactacctc tgagagatgt tggtgttgaa cgaaaatctg cctttagcgt tagactcttc
+     1021 ttaaaagagt tttgtgttga atttttatat ggggcatata atatgttaat gaaacacgtc
+     1081 agagaaatat tggtgcgttc aaaaggccag cctaatgatg agtcatatta tttttgggca
+     1141 atacaatttt ttatggaatt taatcgcaat tacaaatttg aaattaaatt agttagtgaa
+     1201 actatggctt taaatatatt tcattttgtg caagaacgca ttgaagagag tcgtgaaaaa
+     1261 ttgataactg ataagaaaaa aattcctatt tggtctaaac gcatgcattt aggacttaaa
+     1321 gcttataaag aattaatgga aacactctta gtgatgtatc aaagtaaaaa tccaacgtta
+     1381 gaatctagtg ctcgaacaat tttaactaat ttattttaca tggttgaata tagagatttg
+     1441 ttattgggtt tgctaaattt atatgatgaa gtgaaattct cacgaatgta cctcaaggat
+     1501 gttattgaaa caaatcatat ttttatgaaa ctattggagc atttggggaa aaaacagcgc
+     1561 aatttaattg tgcagtgcaa atcaaaaaaa aagacttaca aaaaatctaa aactgctact
+     1621 caagttactc cagaaaatga tgatagtatg tggaataatt tcagtacaaa tcttaaagaa
+     1681 attattcaga tccatgaaca agttaatgta attgaagcaa ggccttatga tcctatatct
+     1741 gaagtgccaa tggaagatca aaaagttgaa acaatgcaac gcatacaaat gcacctaaga
+     1801 aataaacgtt tggaagaatc tgtacaacta ttaagagctt ctagggaagt ttggcctgaa
+     1861 gatagttatt ttggaaaacc agggttaaat agcgatgatg aattagatat tctaaaacaa
+     1921 atattctttg ctgatcttgg aacactcaca ggatatgatg aaaacattac agaatctatt
+     1981 aatttaaatg atactgaaaa tatcaatgtt gatgaagaag aagaagattg tgaagaagat
+     2041 tctagtcaaa taagaacaga agaaactaat tttgaattcc tagattttgt aaaaaaattt
+     2101 gcaaaaccaa aaattttaca aagctgctgt caactcttga aagagtttga tactaattct
+     2161 acttatacca atcatgcaat agtaaaactt ctccatcgta ttacatatga ctgcaagtac
+     2221 agtgctttga tgtttcaagc ttctgttttt cgagtttttc aaaaaatatt ttcatccaaa
+     2281 aatcctaatc ataaagaatt aaaacatttt gctatattta taatgagaaa atttactgaa
+     2341 gttgccaaaa aaaataaaaa agtctttgta gaattattat tctggaaaga tttaaaagtg
+     2401 gcatatgaaa ttgaagaagg gtatgatgca gaccaaaaaa ctaaaacaac aaattggaat
+     2461 gaggaacaag aagatgagtt acatagactt catcaagaat atgcacaaga tatgcccgat
+     2521 gaagatgaag tagcttggat ttgcaaaaac cttattagac aggaccgttc aaaaataagt
+     2581 atcattaaaa aactcaaaca acttgatatt ataccaataa gaaaaaccaa aagaatggtc
+     2641 agagaatttt ctgaagctga aatagtacaa attactcaaa tatttcaaga atttaaagat
+     2701 gcgacttgtc caataaattc aatcatgaat aaattagatg tgaaacgtcc aaaaaatcac
+     2761 ataattgata aaatacttga attgggtttg attagagatc gaaaggagct gttaaaaaaa
+     2821 aaatctaagg attctaataa atctatcaaa aatcaaaacc agtcgagtga tgaaagtaat
+     2881 gatgatttgg atttggatta tgacactgaa cctacttacc atagtttaac ttctgtttat
+     2941 gtattaaatt ctattaaaaa aataatcaat aaggatatga aaacagcttt actgtggttg
+     3001 attgagagct tagacgaggc agtagatgat ttggatgtag acgaatctga tattccccta
+     3061 ttgccattgt ctgatgagtg tatgacagct gttaatgatg ttgattttca agatatgatg
+     3121 caaatattag gcttacatag accttcaagt attcaggaaa cctattggcg tataccaggt
+     3181 agatggcaag caaatgatat ccaccaacga tctacagcaa tcaagaatgt gatagaaggt
+     3241 aattttgtta ctgatgaaac aaatacaacc tataaagttg atgacagtag tgatgaggat
+     3301 gtcggaacaa catttgacag gataaggaaa tctctagctc aaaacagtgt aaatgatgat
+     3361 caggagatca taaatacaaa attgaataat tctcactata agaatagtga tgttgaagat
+     3421 aatgttaccc ctataaaagt acttttggac acaagtggta ataatatcag tggccatagt
+     3481 ttttcaataa aacaattatt ggaagacagt gatgaagatg atttggaaaa gagtattgtt
+     3541 tcaatgaaaa aaagaaaggc tgtgttagaa gacagtgatg aagaagatga agaagctatt
+     3601 cctaaccaga aaatatcaaa tcatattatt ttagaacaag ttgatagtga caaagatgga
+     3661 agtgataaag aaggttttga tgagactcat aaaagaaagt catcgctgac aaacagtgac
+     3721 tctgaagagg aaattggtgg gttcataaaa aagaccaaat actttataaa tgatgacagc
+     3781 gactag
+//
+

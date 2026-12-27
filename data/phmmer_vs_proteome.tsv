@@ -1,0 +1,105 @@
+query	rank	hit	description	evalue	bits
+AgCLK-1_paper	1	XP_027849190.1	uncharacterized protein LOC114128807 [Aphis gossypii]	1.03e-173	575.9
+AgCLK-1_paper	2	XP_027852026.1	protein takeout-like isoform X2 [Aphis gossypii]	5.94e-23	82.2
+AgCLK-1_paper	3	XP_050061003.1	protein takeout-like isoform X3 [Aphis gossypii]	5.94e-23	82.2
+AgCLK-1_paper	4	XP_027853029.1	protein takeout-like isoform X1 [Aphis gossypii]	1.01e-21	78.2
+AgCLK-1_paper	5	XP_027851441.2	protein takeout-like [Aphis gossypii]	1.37e-20	74.5
+AgCLK-1_paper	6	XP_027836794.1	protein takeout-like [Aphis gossypii]	7.23e-19	68.9
+AgCLK-1_paper	7	XP_050056981.1	protein takeout-like [Aphis gossypii]	7.23e-19	68.9
+AgCLK-1_paper	8	XP_027851428.2	protein takeout-like [Aphis gossypii]	3.11e-18	66.8
+AgCLK-1_paper	9	XP_027845927.2	circadian clock-controlled protein daywake-like [Aphis gossypii]	4.69e-18	66.2
+AgCLK-1_paper	10	XP_050060523.1	protein takeout [Aphis gossypii]	9.65e-18	65.2
+AgCLK-1_paper	11	XP_027837391.1	protein takeout-like [Aphis gossypii]	7.06e-17	62.3
+AgCLK-1_paper	12	XP_027852444.1	protein takeout-like [Aphis gossypii]	2.76e-15	57.1
+AgCLK-1_paper	13	XP_027849189.2	putative beta-carotene-binding protein [Aphis gossypii]	4.05e-15	56.6
+AgCLK-1_paper	14	XP_050059049.1	circadian clock-controlled protein daywake-like isoform X1 [Aphis gossypii]	6.27e-14	52.7
+AgCLK-1_paper	15	XP_050059050.1	circadian clock-controlled protein daywake-like isoform X2 [Aphis gossypii]	6.27e-14	52.7
+AgCLK-1_paper	16	XP_050059052.1	circadian clock-controlled protein daywake-like isoform X3 [Aphis gossypii]	6.27e-14	52.7
+AgCLK-1_paper	17	XP_050060524.1	uncharacterized protein LOC114129399 isoform X1 [Aphis gossypii]	3.83e-13	50.1
+AgCLK-1_paper	18	XP_027836146.2	protein takeout-like [Aphis gossypii]	4.51e-13	49.9
+AgCLK-1_paper	19	XP_027851538.1	protein takeout-like [Aphis gossypii]	4.58e-13	49.9
+AgCLK-1_paper	20	XP_027837409.1	uncharacterized protein LOC114119883 [Aphis gossypii]	3.76e-12	46.9
+AgCLK-1_paper	21	XP_050060525.1	uncharacterized protein LOC114129399 isoform X2 [Aphis gossypii]	7.74e-12	45.8
+AgCLK-1_paper	22	XP_050057137.1	protein takeout-like [Aphis gossypii]	3.49e-11	43.7
+AgCLK-1_paper	23	XP_050053194.1	protein takeout-like [Aphis gossypii]	1.08e-10	42.1
+AgCLK-1_paper	24	XP_027846756.2	uncharacterized protein LOC114126913 isoform X1 [Aphis gossypii]	6.41e-10	39.6
+AgCLK-1_paper	25	XP_027846757.1	uncharacterized protein LOC114126913 isoform X2 [Aphis gossypii]	7.10e-10	39.4
+AgCLK-1_paper	26	XP_027846758.1	uncharacterized protein LOC114126913 isoform X2 [Aphis gossypii]	7.10e-10	39.4
+AgCLK-1_paper	27	XP_027846759.1	uncharacterized protein LOC114126913 isoform X2 [Aphis gossypii]	7.10e-10	39.4
+AgCLK-1_paper	28	XP_050060537.1	uncharacterized protein LOC126551404 [Aphis gossypii]	4.67e-09	36.7
+AgCLK-1_paper	29	XP_050059700.1	uncharacterized protein LOC126550989, partial [Aphis gossypii]	1.87e-08	34.8
+AgCLK-1_paper	30	XP_027846316.1	uncharacterized protein LOC114126543 [Aphis gossypii]	1.32e-07	32.0
+AgCLK-1_paper	31	XP_050064142.1	uncharacterized protein LOC114127122 isoform X2 [Aphis gossypii]	1.83e-05	25.0
+AgCLK-1_paper	32	XP_050064141.1	uncharacterized protein LOC114127122 isoform X1 [Aphis gossypii]	2.17e-05	24.7
+AgCLK-2_paper	1	XP_027849189.2	putative beta-carotene-binding protein [Aphis gossypii]	2.20e-167	555.0
+AgCLK-2_paper	2	XP_027851428.2	protein takeout-like [Aphis gossypii]	8.12e-33	114.4
+AgCLK-2_paper	3	XP_027851441.2	protein takeout-like [Aphis gossypii]	1.36e-29	103.9
+AgCLK-2_paper	4	XP_027845927.2	circadian clock-controlled protein daywake-like [Aphis gossypii]	6.28e-28	98.4
+AgCLK-2_paper	5	XP_050059049.1	circadian clock-controlled protein daywake-like isoform X1 [Aphis gossypii]	2.77e-25	89.7
+AgCLK-2_paper	6	XP_050059050.1	circadian clock-controlled protein daywake-like isoform X2 [Aphis gossypii]	2.77e-25	89.7
+AgCLK-2_paper	7	XP_050059052.1	circadian clock-controlled protein daywake-like isoform X3 [Aphis gossypii]	2.77e-25	89.7
+AgCLK-2_paper	8	XP_027853029.1	protein takeout-like isoform X1 [Aphis gossypii]	5.93e-25	88.7
+AgCLK-2_paper	9	XP_027852026.1	protein takeout-like isoform X2 [Aphis gossypii]	6.72e-25	88.5
+AgCLK-2_paper	10	XP_050061003.1	protein takeout-like isoform X3 [Aphis gossypii]	6.72e-25	88.5
+AgCLK-2_paper	11	XP_050053194.1	protein takeout-like [Aphis gossypii]	8.05e-22	78.4
+AgCLK-2_paper	12	XP_027837391.1	protein takeout-like [Aphis gossypii]	8.81e-22	78.3
+AgCLK-2_paper	13	XP_027836794.1	protein takeout-like [Aphis gossypii]	2.64e-21	76.7
+AgCLK-2_paper	14	XP_050056981.1	protein takeout-like [Aphis gossypii]	2.64e-21	76.7
+AgCLK-2_paper	15	XP_050060523.1	protein takeout [Aphis gossypii]	8.88e-21	75.0
+AgCLK-2_paper	16	XP_027836146.2	protein takeout-like [Aphis gossypii]	1.43e-20	74.3
+AgCLK-2_paper	17	XP_050060537.1	uncharacterized protein LOC126551404 [Aphis gossypii]	1.27e-18	67.9
+AgCLK-2_paper	18	XP_027851538.1	protein takeout-like [Aphis gossypii]	2.12e-18	67.2
+AgCLK-2_paper	19	XP_027852444.1	protein takeout-like [Aphis gossypii]	2.30e-18	67.1
+AgCLK-2_paper	20	XP_027837409.1	uncharacterized protein LOC114119883 [Aphis gossypii]	4.73e-18	66.1
+AgCLK-2_paper	21	XP_050057137.1	protein takeout-like [Aphis gossypii]	5.57e-16	59.3
+AgCLK-2_paper	22	XP_050060524.1	uncharacterized protein LOC114129399 isoform X1 [Aphis gossypii]	1.57e-15	57.8
+AgCLK-2_paper	23	XP_027849190.1	uncharacterized protein LOC114128807 [Aphis gossypii]	2.65e-15	57.1
+AgCLK-2_paper	24	XP_050059700.1	uncharacterized protein LOC126550989, partial [Aphis gossypii]	4.64e-14	53.0
+AgCLK-2_paper	25	XP_050060525.1	uncharacterized protein LOC114129399 isoform X2 [Aphis gossypii]	5.93e-13	49.4
+AgCLK-2_paper	26	XP_027846757.1	uncharacterized protein LOC114126913 isoform X2 [Aphis gossypii]	6.30e-10	39.5
+AgCLK-2_paper	27	XP_027846758.1	uncharacterized protein LOC114126913 isoform X2 [Aphis gossypii]	6.30e-10	39.5
+AgCLK-2_paper	28	XP_027846759.1	uncharacterized protein LOC114126913 isoform X2 [Aphis gossypii]	6.30e-10	39.5
+AgCLK-2_paper	29	XP_027846756.2	uncharacterized protein LOC114126913 isoform X1 [Aphis gossypii]	7.97e-10	39.1
+AgCLK-2_paper	30	XP_050064142.1	uncharacterized protein LOC114127122 isoform X2 [Aphis gossypii]	1.77e-09	38.0
+AgCLK-2_paper	31	XP_050064141.1	uncharacterized protein LOC114127122 isoform X1 [Aphis gossypii]	2.02e-09	37.8
+AgCLK-2_paper	32	XP_027846316.1	uncharacterized protein LOC114126543 [Aphis gossypii]	4.66e-09	36.6
+AgTIM-1_paper	1	XP_027842162.1	TIMELESS-interacting protein [Aphis gossypii]	9.63e-148	490.3
+AgTIM-2_paper	1	XP_050054655.1	protein timeless homolog isoform X3 [Aphis gossypii]	0.00e+00	2776.6
+AgTIM-2_paper	2	XP_050054656.1	protein timeless homolog isoform X4 [Aphis gossypii]	0.00e+00	2771.8
+AgTIM-2_paper	3	XP_050054654.1	protein timeless homolog isoform X2 [Aphis gossypii]	0.00e+00	2753.8
+AgTIM-2_paper	4	XP_050054653.1	protein timeless homolog isoform X1 [Aphis gossypii]	0.00e+00	2743.1
+AgTIM-2_paper	5	XP_050066513.1	protein timeless homolog isoform X3 [Aphis gossypii]	0.00e+00	2528.9
+AgTIM-2_paper	6	XP_050066514.1	protein timeless homolog isoform X4 [Aphis gossypii]	0.00e+00	2528.0
+AgTIM-2_paper	7	XP_050066512.1	protein timeless homolog isoform X2 [Aphis gossypii]	0.00e+00	2510.2
+AgTIM-2_paper	8	XP_050066510.1	protein timeless homolog isoform X1 [Aphis gossypii]	0.00e+00	2499.6
+AgTIM-2_paper	9	XP_050066511.1	protein timeless homolog isoform X1 [Aphis gossypii]	0.00e+00	2499.6
+AgTIM-2_paper	10	XP_050063593.1	protein timeless [Aphis gossypii]	2.80e-23	82.3
+AgCLOCK_true	1	XP_027851636.1	circadian locomoter output cycles protein kaput-like [Aphis gossypii]	0.00e+00	1359.1
+AgCLOCK_true	2	XP_050055712.1	circadian locomoter output cycles protein kaput-like [Aphis gossypii]	0.00e+00	1359.1
+AgCLOCK_true	3	XP_027839432.2	aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Aphis gossypii]	3.03e-39	135.4
+AgCLOCK_true	4	XP_027839436.2	aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Aphis gossypii]	3.03e-39	135.4
+AgCLOCK_true	5	XP_050060574.1	protein cycle isoform X4 [Aphis gossypii]	9.13e-39	133.8
+AgCLOCK_true	6	XP_050060568.1	protein cycle isoform X3 [Aphis gossypii]	9.84e-39	133.7
+AgCLOCK_true	7	XP_050060571.1	protein cycle isoform X3 [Aphis gossypii]	9.84e-39	133.7
+AgCLOCK_true	8	XP_027847054.2	protein cycle isoform X1 [Aphis gossypii]	1.20e-38	133.4
+AgCLOCK_true	9	XP_050057008.1	aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Aphis gossypii]	1.47e-38	133.1
+AgCLOCK_true	10	XP_050057009.1	aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Aphis gossypii]	1.47e-38	133.1
+AgCLOCK_true	11	XP_027839434.2	aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Aphis gossypii]	4.32e-38	131.6
+AgCLOCK_true	12	XP_050060565.1	protein cycle isoform X2 [Aphis gossypii]	1.27e-37	130.0
+AgCLOCK_true	13	XP_050053048.1	single-minded homolog 2-like [Aphis gossypii]	4.13e-32	111.8
+AgCLOCK_true	14	XP_050058729.1	LOW QUALITY PROTEIN: uncharacterized protein LOC114128861 [Aphis gossypii]	8.11e-29	100.9
+AgCLOCK_true	15	XP_027839111.2	hypoxia-inducible factor 1-alpha-like [Aphis gossypii]	1.99e-23	83.1
+AgCLOCK_true	16	XP_050056050.1	aryl hydrocarbon receptor protein 1 isoform X2 [Aphis gossypii]	2.22e-21	76.4
+AgCLOCK_true	17	XP_050056045.1	aryl hydrocarbon receptor protein 1 isoform X1 [Aphis gossypii]	2.26e-21	76.4
+AgCLOCK_true	18	XP_050056046.1	aryl hydrocarbon receptor protein 1 isoform X1 [Aphis gossypii]	2.26e-21	76.4
+AgCLOCK_true	19	XP_050056047.1	aryl hydrocarbon receptor protein 1 isoform X1 [Aphis gossypii]	2.26e-21	76.4
+AgCLOCK_true	20	XP_050056048.1	aryl hydrocarbon receptor protein 1 isoform X1 [Aphis gossypii]	2.26e-21	76.4
+AgCLOCK_true	21	XP_050056049.1	aryl hydrocarbon receptor protein 1 isoform X1 [Aphis gossypii]	2.26e-21	76.4
+AgCLOCK_true	22	XP_050056053.1	aryl hydrocarbon receptor protein 1 isoform X5 [Aphis gossypii]	2.43e-21	76.3
+AgCLOCK_true	23	XP_050056055.1	aryl hydrocarbon receptor protein 1 isoform X7 [Aphis gossypii]	1.04e-20	74.2
+AgCLOCK_true	24	XP_050056054.1	aryl hydrocarbon receptor protein 1 isoform X6 [Aphis gossypii]	1.05e-20	74.2
+AgCLOCK_true	25	XP_050056052.1	aryl hydrocarbon receptor protein 1 isoform X4 [Aphis gossypii]	1.26e-20	73.9
+AgCLOCK_true	26	XP_050056051.1	aryl hydrocarbon receptor protein 1 isoform X3 [Aphis gossypii]	1.26e-20	73.9
+AgCLOCK_true	27	XP_050054390.1	LOW QUALITY PROTEIN: protein trachealess-like [Aphis gossypii]	8.44e-15	54.7
+AgCLOCK_true	28	XP_050057751.1	neuronal PAS domain-containing protein 4A [Aphis gossypii]	2.05e-10	40.2
+AgCLOCK_true	29	XP_050059358.1	period circadian protein isoform X3 [Aphis gossypii]	2.54e-07	30.0

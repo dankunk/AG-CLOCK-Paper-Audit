@@ -1,0 +1,9 @@
+comparison	CE_RMSD_A	aligned_CA
+AgCLK-1 vs same gene, genome model	0.2	224
+AgCLK-2 vs same gene, genome model	0.8	168
+AgCLK-1 vs AgCLK-2	3.5	160
+AgCLK-1 vs fly Takeout	3.2	216
+AgCLK-2 vs fly Takeout	3.1	200
+AgCLK-1 vs Aphid CLOCK (real)	6.6	72
+AgCLK-2 vs Aphid CLOCK (real)	6.3	72
+Aphid CLOCK (real) vs fly CLOCK	4.2	256

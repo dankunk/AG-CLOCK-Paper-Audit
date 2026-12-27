@@ -1,0 +1,29 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+AG-CLOCK Paper Audit, by Daniel Kunk (2026).
+
+The report, tables, figures, figure legends, logs and derived data in this
+repository are licensed under the Creative Commons Attribution 4.0
+International License. You may share and adapt them for any purpose, provided
+you give appropriate credit, link to the license, and indicate if changes were
+made. The code (scripts/, run_all.sh, pyproject.toml, uv.lock) is under the
+MIT License instead; see LICENSE.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary:           https://creativecommons.org/licenses/by/4.0/
+
+NOT COVERED: Figure 2, panel A
+  The two pictures in panel A of Figure 2 are cropped from Fig. 3 of:
+  Liu W, Yu Q, Wang C, Zhu X, Wang L, Zhang K, Li D, Ji J, Luo J, Cui J, Gao X.
+  Silencing the rhythm gene AgCLK-1 reduced feeding of Aphis gossypii.
+  International Journal of Biological Macromolecules 254 (2024) 127777.
+  https://doi.org/10.1016/j.ijbiomac.2023.127777
+  They are reproduced here, with this attribution, only for criticism and
+  comment on that paper (fair use). They are not ours: they remain the work of
+  their authors and publisher, they are not covered by this license or by the
+  MIT License, and this repository grants no right to reuse them.
+
+Public database records in data/ (NCBI, UniProt, InterPro, Pfam, PANTHER,
+AlphaFold DB) are redistributed unmodified from their providers and remain
+under their original providers' licenses and terms (not re-licensed here);
+see Data credits in README.md.

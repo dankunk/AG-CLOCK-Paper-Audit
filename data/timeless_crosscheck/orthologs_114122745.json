@@ -1,0 +1,89 @@
+{
+ "reports": [
+  {
+   "gene": {
+    "gene_id": "114122745",
+    "symbol": "LOC114122745",
+    "description": "protein timeless homolog",
+    "tax_id": "80765",
+    "taxname": "Aphis gossypii",
+    "common_name": "cotton aphid",
+    "type": "PROTEIN_CODING",
+    "orientation": "plus",
+    "chromosomes": [
+     "Un"
+    ],
+    "annotations": [
+     {
+      "assembly_accession": "GCF_020184175.1",
+      "assembly_name": "ASM2018417v2",
+      "annotation_name": "NCBI Aphis gossypii Annotation Release 101",
+      "annotation_release_date": "2022-08-17",
+      "genomic_locations": [
+       {
+        "genomic_accession_version": "NW_026083391.1",
+        "sequence_name": "Unplaced Scaffold",
+        "genomic_range": {
+         "begin": "13765",
+         "end": "21783",
+         "orientation": "plus"
+        }
+       }
+      ]
+     }
+    ],
+    "transcript_count": 5,
+    "protein_count": 5,
+    "transcript_type_counts": [
+     {
+      "type": "PROTEIN_CODING_MODEL",
+      "count": 5
+     }
+    ],
+    "gene_ontology": {
+     "assigned_by": "RefSeq",
+     "molecular_functions": [
+      {
+       "name": "DNA binding",
+       "go_id": "GO:0003677",
+       "evidence_code": "IEA",
+       "qualifier": "enables"
+      }
+     ],
+     "biological_processes": [
+      {
+       "name": "DNA repair",
+       "go_id": "GO:0006281",
+       "evidence_code": "IEA",
+       "qualifier": "involved_in"
+      },
+      {
+       "name": "DNA replication checkpoint signaling",
+       "go_id": "GO:0000076",
+       "evidence_code": "IEA",
+       "qualifier": "involved_in"
+      },
+      {
+       "name": "replication fork arrest",
+       "go_id": "GO:0043111",
+       "evidence_code": "IEA",
+       "qualifier": "involved_in"
+      }
+     ],
+     "cellular_components": [
+      {
+       "name": "replication fork protection complex",
+       "go_id": "GO:0031298",
+       "evidence_code": "IEA",
+       "qualifier": "part_of"
+      }
+     ]
+    }
+   },
+   "query": [
+    "114122745"
+   ]
+  }
+ ],
+ "total_count": 1
+}

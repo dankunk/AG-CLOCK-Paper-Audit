@@ -1,0 +1,93 @@
+pyhmmer 0.12.3
+Pfam HMMs: PF00010.32(HLH), PF00989.33(PAS), PF04821.21(TIMELESS), PF05029.21(TIMELESS_C), PF06585.18(JHBP), PF07962.19(Swi3), PF08447.20(PAS_3), PF12114.16(Period_C), PF14598.14(PAS_11)
+
+# hmmscan (Pfam gathering thresholds)
+AgCLK-1_paper   JHBP 13-268 (E=5.78e-53)
+AgCLK-2_paper   JHBP 9-247 (E=3.12e-63)
+AgTIM-1_paper   Swi3 56-138 (E=1.67e-27)
+AgTIM-2_paper   TIMELESS 22-284 (E=1.15e-71); TIMELESS_C 981-1077 (E=6.90e-18)
+AgCLOCK_true    PAS_11 258-365 (E=1.13e-22); PAS_3 271-358 (E=1.90e-18); HLH 28-78 (E=1.65e-12); PAS 102-186 (E=9.11e-09)
+AgCYCLE_true    PAS_11 385-492 (E=5.91e-26); PAS 181-246 (E=8.49e-10); PAS 382-483 (E=4.13e-09); PAS_3 397-484 (E=1.29e-11); HLH 108-161 (E=4.36e-18)
+DmCLOCK         PAS_11 264-372 (E=1.20e-21); PAS_3 277-364 (E=3.70e-16); HLH 16-65 (E=2.17e-10)
+DmTAKEOUT       JHBP 5-246 (E=9.47e-70)
+DmTIM           TIMELESS 24-293 (E=1.25e-45); TIMELESS_C 987-1111 (E=2.53e-21)
+DmTIMEOUT       TIMELESS 22-281 (E=4.91e-69); TIMELESS_C 1012-1114 (E=1.45e-17)
+HsTIMELESS      TIMELESS 24-284 (E=1.39e-76); TIMELESS_C 1002-1101 (E=2.11e-27)
+HsTIPIN         Swi3 66-148 (E=3.42e-34)
+MmTIMELESS      TIMELESS 24-284 (E=3.39e-79); TIMELESS_C 999-1098 (E=1.45e-26)
+MmTIPIN         Swi3 63-145 (E=3.81e-35)
+AgTIM_true      TIMELESS 24-291 (E=2.32e-22)
+
+Proteome: GCF_020184175.1, 26009 proteins
+
+# phmmer AgCLK-1_paper -> 32 hits (E<=1e-3)
+    1 XP_027849190.1   E=1.0e-173   575.9  uncharacterized protein LOC114128807 [Aphis gossypii]
+    2 XP_027852026.1   E=5.9e-23    82.2  protein takeout-like isoform X2 [Aphis gossypii]
+    3 XP_050061003.1   E=5.9e-23    82.2  protein takeout-like isoform X3 [Aphis gossypii]
+    4 XP_027853029.1   E=1.0e-21    78.2  protein takeout-like isoform X1 [Aphis gossypii]
+    5 XP_027851441.2   E=1.4e-20    74.5  protein takeout-like [Aphis gossypii]
+    6 XP_027836794.1   E=7.2e-19    68.9  protein takeout-like [Aphis gossypii]
+    7 XP_050056981.1   E=7.2e-19    68.9  protein takeout-like [Aphis gossypii]
+    8 XP_027851428.2   E=3.1e-18    66.8  protein takeout-like [Aphis gossypii]
+    9 XP_027845927.2   E=4.7e-18    66.2  circadian clock-controlled protein daywake-like [Aphis gossypii]
+   10 XP_050060523.1   E=9.6e-18    65.2  protein takeout [Aphis gossypii]
+   11 XP_027837391.1   E=7.1e-17    62.3  protein takeout-like [Aphis gossypii]
+   12 XP_027852444.1   E=2.8e-15    57.1  protein takeout-like [Aphis gossypii]
+  -> true CLOCK (XP_027851636.1/XP_050055712.1) among hits: NOT FOUND (E<=1e-3)
+  -> hits annotated takeout/daywake: 18 of 32
+  -> hits with a JHBP/Takeout domain (PF06585, gathering threshold): 32 of 32
+
+# phmmer AgCLK-2_paper -> 32 hits (E<=1e-3)
+    1 XP_027849189.2   E=2.2e-167   555.0  putative beta-carotene-binding protein [Aphis gossypii]
+    2 XP_027851428.2   E=8.1e-33   114.4  protein takeout-like [Aphis gossypii]
+    3 XP_027851441.2   E=1.4e-29   103.9  protein takeout-like [Aphis gossypii]
+    4 XP_027845927.2   E=6.3e-28    98.4  circadian clock-controlled protein daywake-like [Aphis gossypii]
+    5 XP_050059049.1   E=2.8e-25    89.7  circadian clock-controlled protein daywake-like isoform X1 [Aphis goss
+    6 XP_050059050.1   E=2.8e-25    89.7  circadian clock-controlled protein daywake-like isoform X2 [Aphis goss
+    7 XP_050059052.1   E=2.8e-25    89.7  circadian clock-controlled protein daywake-like isoform X3 [Aphis goss
+    8 XP_027853029.1   E=5.9e-25    88.7  protein takeout-like isoform X1 [Aphis gossypii]
+    9 XP_027852026.1   E=6.7e-25    88.5  protein takeout-like isoform X2 [Aphis gossypii]
+   10 XP_050061003.1   E=6.7e-25    88.5  protein takeout-like isoform X3 [Aphis gossypii]
+   11 XP_050053194.1   E=8.0e-22    78.4  protein takeout-like [Aphis gossypii]
+   12 XP_027837391.1   E=8.8e-22    78.3  protein takeout-like [Aphis gossypii]
+  -> true CLOCK (XP_027851636.1/XP_050055712.1) among hits: NOT FOUND (E<=1e-3)
+  -> hits annotated takeout/daywake: 18 of 32
+  -> hits with a JHBP/Takeout domain (PF06585, gathering threshold): 32 of 32
+
+# phmmer AgTIM-1_paper -> 1 hits (E<=1e-3)
+    1 XP_027842162.1   E=9.6e-148   490.3  TIMELESS-interacting protein [Aphis gossypii]
+  -> true CLOCK (XP_027851636.1/XP_050055712.1) among hits: NOT FOUND (E<=1e-3)
+  -> hits annotated takeout/daywake: 0 of 1
+  -> hits with a JHBP/Takeout domain (PF06585, gathering threshold): 0 of 1
+
+# phmmer AgTIM-2_paper -> 10 hits (E<=1e-3)
+    1 XP_050054655.1   E=0.0e+00  2776.6  protein timeless homolog isoform X3 [Aphis gossypii]
+    2 XP_050054656.1   E=0.0e+00  2771.8  protein timeless homolog isoform X4 [Aphis gossypii]
+    3 XP_050054654.1   E=0.0e+00  2753.8  protein timeless homolog isoform X2 [Aphis gossypii]
+    4 XP_050054653.1   E=0.0e+00  2743.1  protein timeless homolog isoform X1 [Aphis gossypii]
+    5 XP_050066513.1   E=0.0e+00  2528.9  protein timeless homolog isoform X3 [Aphis gossypii]
+    6 XP_050066514.1   E=0.0e+00  2528.0  protein timeless homolog isoform X4 [Aphis gossypii]
+    7 XP_050066512.1   E=0.0e+00  2510.2  protein timeless homolog isoform X2 [Aphis gossypii]
+    8 XP_050066510.1   E=0.0e+00  2499.6  protein timeless homolog isoform X1 [Aphis gossypii]
+    9 XP_050066511.1   E=0.0e+00  2499.6  protein timeless homolog isoform X1 [Aphis gossypii]
+   10 XP_050063593.1   E=2.8e-23    82.3  protein timeless [Aphis gossypii]
+  -> true CLOCK (XP_027851636.1/XP_050055712.1) among hits: NOT FOUND (E<=1e-3)
+  -> hits annotated takeout/daywake: 0 of 10
+  -> hits with a JHBP/Takeout domain (PF06585, gathering threshold): 0 of 10
+
+# phmmer AgCLOCK_true -> 29 hits (E<=1e-3)
+    1 XP_027851636.1   E=0.0e+00  1359.1  circadian locomoter output cycles protein kaput-like [Aphis gossypii]
+    2 XP_050055712.1   E=0.0e+00  1359.1  circadian locomoter output cycles protein kaput-like [Aphis gossypii]
+    3 XP_027839432.2   E=3.0e-39   135.4  aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Aph
+    4 XP_027839436.2   E=3.0e-39   135.4  aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Aph
+    5 XP_050060574.1   E=9.1e-39   133.8  protein cycle isoform X4 [Aphis gossypii]
+    6 XP_050060568.1   E=9.8e-39   133.7  protein cycle isoform X3 [Aphis gossypii]
+    7 XP_050060571.1   E=9.8e-39   133.7  protein cycle isoform X3 [Aphis gossypii]
+    8 XP_027847054.2   E=1.2e-38   133.4  protein cycle isoform X1 [Aphis gossypii]
+    9 XP_050057008.1   E=1.5e-38   133.1  aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Aph
+   10 XP_050057009.1   E=1.5e-38   133.1  aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Aph
+   11 XP_027839434.2   E=4.3e-38   131.6  aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Aph
+   12 XP_050060565.1   E=1.3e-37   130.0  protein cycle isoform X2 [Aphis gossypii]
+  -> true CLOCK (XP_027851636.1/XP_050055712.1) among hits: (2, 0.0)
+  -> hits annotated takeout/daywake: 0 of 29
+  -> hits with a JHBP/Takeout domain (PF06585, gathering threshold): 0 of 29

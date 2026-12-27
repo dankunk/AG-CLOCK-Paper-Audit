@@ -1,0 +1,45 @@
+{
+ "count": 1,
+ "next": null,
+ "previous": null,
+ "results": [
+  {
+   "metadata": {
+    "accession": "PTHR22940",
+    "name": "TIMEOUT/TIMELESS-2",
+    "source_database": "panther",
+    "type": "family",
+    "integrated": "IPR044998",
+    "member_databases": null,
+    "go_terms": null
+   },
+   "proteins": [
+    {
+     "accession": "q8inh7",
+     "protein_length": 1384,
+     "source_database": "unreviewed",
+     "organism": "7227",
+     "in_alphafold": true,
+     "entry_protein_locations": [
+      {
+       "fragments": [
+        {
+         "start": 8,
+         "end": 1382,
+         "dc-status": "CONTINUOUS"
+        }
+       ],
+       "representative": true,
+       "model": "PTHR22940:SF4",
+       "score": 0,
+       "subfamily": {
+        "accession": "PTHR22940:SF4",
+        "name": "PROTEIN TIMELESS HOMOLOG"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

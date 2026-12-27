@@ -1,0 +1,14 @@
+item	paper_says	what_the_record_or_arithmetic_shows	source
+AgCLK-1/-2 family	"Takeout family" (Table 2) yet named CLK and described as clock genes	InterPro: JHBP/Takeout only; no bHLH or PAS (the domains that define CLOCK)	Table 2; Fig. 1 of this audit
+Domain content	All four proteins "contained two highly conserved structural domains, Swis and TIMELESS" (Abstract, 3.1)	Only AgTIM-1 has Swi3; only AgTIM-2 has TIMELESS. AgCLK-1/-2 have neither	InterPro + hmmscan
+AgTIM-2 ORF	3784 bp (Table 2; text)	3784 is not divisible by 3; GenBank CDS is 3786 bp (1261 aa + stop)	OR160349
+AgTIM-2 mass	149.96 kDa, pI 5.45	Deposited 1261 aa protein = 147.15 kDa (ProtParam); 149.96 kDa / pI 5.45 match exactly RefSeq isoform X4 of the same gene (XP_050054656.1, 1286 aa), so a different isoform was characterised than deposited	logs/protparam_check.log
+AgTIM-2 length in Fig. S1	1285 aa in alignment numbering	Deposited protein is 1261 aa; close to the 1286 aa isoform X4 (XP_050054656.1)	SuppFig1 vs XCD14295.1
+Structure text	"AgTIM-1 has 10 alpha-helices; and AgTIM-1 has 51 alpha-helices"	Second AgTIM-1 presumably AgTIM-2 (typo)	Section 3.1
+Phylogeny text	AgTIM-1 "most closely related to homologs in Aphis craccivora" and, in the same sentence, "most closely related to a homolog in Tribolium castaneum"	Contradictory. The paper's own Fig. 2 puts AgTIM-1 next to AcrTIM-1 and AgCLK-2 next to TcCLK-1; the Discussion instead groups AgCLK-2 with Aphididae and AgTIM-1 with T. castaneum. Also Tribolium is placed in "family Stegomyidae" (it is Tenebrionidae)	Section 3.1; Discussion; Fig. 2
+Phylogeny (paper Fig. 2)	CLK and TIM sequences placed in one NJ tree	Unrelated families (JHBP vs Timeless) cannot be meaningfully co-aligned; a "BmTIM-2" sits inside the CLK clade; no accessions or bootstrap values are given for reference sequences	paper Fig. 2
+EPG 1 d treated	Np 10,721.79 s; Pr 1,658.54 s	Sum = 12,380 s, not the 21,600 s (6 h) recording; all other pairs sum to exactly 21,600 s (e.g. 3 d treated 10,182.45 + 11,417.55)	Section 3.3
+Knockdown vs phenotype	25-35% reduction in transcript; "active feeding time was 0" at 3 and 5 d	A modest knockdown producing complete feeding cessation needs controls (second non-overlapping dsRNA, off-target check, rescue); none reported. Fig. 5 legend calls it a "knockout"	Section 3.3; Fig. 5
+dsRNA target	dsAgCLK-1 silences "the rhythm gene" CLK	481-bp trigger shares 461 exact 21-mers with LOC114128807 (the RefSeq gene model of AgCLK-1 itself; Takeout family, RefSeq name "uncharacterized") and 0 with the Clock transcripts	logs/primer_dsrna_check.log
+Species name	"Aphis cerana" in the paper's Fig. 2 legend	Apis cerana (honey bee)	paper Fig. 2 legend
+Reference gene	"Glycerol triphosphate dehydrogenase (GAPDH)"	GAPDH = glyceraldehyde-3-phosphate dehydrogenase	Section 2.3

@@ -1,0 +1,208 @@
+{
+ "uids": [
+  "114119016",
+  "114122746",
+  "114122745",
+  "114123406"
+ ],
+ "114119016": {
+  "uid": "114119016",
+  "name": "tim",
+  "description": "timeless",
+  "status": "",
+  "currentid": "",
+  "chromosome": "X",
+  "geneticsource": "genomic",
+  "maplocation": "",
+  "otheraliases": "",
+  "otherdesignations": "protein timeless",
+  "nomenclaturesymbol": "",
+  "nomenclaturename": "",
+  "nomenclaturestatus": "",
+  "mim": [],
+  "genomicinfo": [
+   {
+    "chrloc": "X",
+    "chraccver": "NC_065533.1",
+    "chrstart": 12418978,
+    "chrstop": 12433557,
+    "exoncount": 16
+   }
+  ],
+  "geneweight": 67,
+  "summary": "",
+  "chrsort": "X",
+  "chrstart": 12418978,
+  "organism": {
+   "scientificname": "Aphis gossypii",
+   "commonname": "cotton aphid",
+   "taxid": 80765
+  },
+  "locationhist": [
+   {
+    "annotationrelease": "101",
+    "assemblyaccver": "GCF_020184175.1",
+    "chraccver": "NC_065533.1",
+    "chrstart": 12418978,
+    "chrstop": 12433557
+   },
+   {
+    "annotationrelease": "100",
+    "assemblyaccver": "GCF_004010815.1",
+    "chraccver": "NW_021006614.1",
+    "chrstart": 96008,
+    "chrstop": 58604
+   }
+  ]
+ },
+ "114122746": {
+  "uid": "114122746",
+  "name": "LOC114122746",
+  "description": "protein timeless homolog",
+  "status": "",
+  "currentid": "",
+  "chromosome": "1",
+  "geneticsource": "genomic",
+  "maplocation": "",
+  "otheraliases": "",
+  "otherdesignations": "protein timeless homolog",
+  "nomenclaturesymbol": "",
+  "nomenclaturename": "",
+  "nomenclaturestatus": "",
+  "mim": [],
+  "genomicinfo": [
+   {
+    "chrloc": "1",
+    "chraccver": "NC_065530.1",
+    "chrstart": 72063,
+    "chrstop": 79975,
+    "exoncount": 22
+   }
+  ],
+  "geneweight": 3,
+  "summary": "",
+  "chrsort": "01",
+  "chrstart": 72063,
+  "organism": {
+   "scientificname": "Aphis gossypii",
+   "commonname": "cotton aphid",
+   "taxid": 80765
+  },
+  "locationhist": [
+   {
+    "annotationrelease": "101",
+    "assemblyaccver": "GCF_020184175.1",
+    "chraccver": "NC_065530.1",
+    "chrstart": 72063,
+    "chrstop": 79975
+   },
+   {
+    "annotationrelease": "100",
+    "assemblyaccver": "GCF_004010815.1",
+    "chraccver": "NW_021007606.1",
+    "chrstart": 4632,
+    "chrstop": 2884
+   }
+  ]
+ },
+ "114122745": {
+  "uid": "114122745",
+  "name": "LOC114122745",
+  "description": "protein timeless homolog",
+  "status": "",
+  "currentid": "",
+  "chromosome": "Un",
+  "geneticsource": "genomic",
+  "maplocation": "",
+  "otheraliases": "",
+  "otherdesignations": "protein timeless homolog",
+  "nomenclaturesymbol": "",
+  "nomenclaturename": "",
+  "nomenclaturestatus": "",
+  "mim": [],
+  "genomicinfo": [
+   {
+    "chrloc": "",
+    "chraccver": "NW_026083391.1",
+    "chrstart": 13764,
+    "chrstop": 21782,
+    "exoncount": 22
+   }
+  ],
+  "geneweight": 3,
+  "summary": "",
+  "chrsort": "~~last",
+  "chrstart": 999999999,
+  "organism": {
+   "scientificname": "Aphis gossypii",
+   "commonname": "cotton aphid",
+   "taxid": 80765
+  },
+  "locationhist": [
+   {
+    "annotationrelease": "101",
+    "assemblyaccver": "GCF_020184175.1",
+    "chraccver": "NW_026083391.1",
+    "chrstart": 13764,
+    "chrstop": 21782
+   },
+   {
+    "annotationrelease": "100",
+    "assemblyaccver": "GCF_004010815.1",
+    "chraccver": "NW_021007606.1",
+    "chrstart": 2342,
+    "chrstop": 6
+   }
+  ]
+ },
+ "114123406": {
+  "uid": "114123406",
+  "name": "LOC114123406",
+  "description": "TIMELESS-interacting protein",
+  "status": "",
+  "currentid": "",
+  "chromosome": "1",
+  "geneticsource": "genomic",
+  "maplocation": "",
+  "otheraliases": "",
+  "otherdesignations": "TIMELESS-interacting protein",
+  "nomenclaturesymbol": "",
+  "nomenclaturename": "",
+  "nomenclaturestatus": "",
+  "mim": [],
+  "genomicinfo": [
+   {
+    "chrloc": "1",
+    "chraccver": "NC_065530.1",
+    "chrstart": 33957021,
+    "chrstop": 33954129,
+    "exoncount": 3
+   }
+  ],
+  "geneweight": 7,
+  "summary": "",
+  "chrsort": "01",
+  "chrstart": 33954129,
+  "organism": {
+   "scientificname": "Aphis gossypii",
+   "commonname": "cotton aphid",
+   "taxid": 80765
+  },
+  "locationhist": [
+   {
+    "annotationrelease": "101",
+    "assemblyaccver": "GCF_020184175.1",
+    "chraccver": "NC_065530.1",
+    "chrstart": 33957021,
+    "chrstop": 33954129
+   },
+   {
+    "annotationrelease": "100",
+    "assemblyaccver": "GCF_004010815.1",
+    "chraccver": "NW_021007814.1",
+    "chrstart": 44624,
+    "chrstop": 47516
+   }
+  ]
+ }
+}

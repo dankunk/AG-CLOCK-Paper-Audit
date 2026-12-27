@@ -1,0 +1,18 @@
+[project]
+name = "agclk-audit"
+version = "1.0.0"
+description = "Reproducible post-publication audit of Liu et al. 2024 (Int. J. Biol. Macromol. 254:127777): 'AgCLK-1' is a Takeout gene, not CLOCK"
+readme = "README.md"
+requires-python = ">=3.14,<3.15"
+# Exact versions that produced the committed results (2026-12-11/12).
+dependencies = [
+    "biopython==1.88",
+    "pyhmmer==0.12.3",
+    "matplotlib==3.11.2",
+    "numpy==2.5.5",
+    "pillow==13.0.0",
+    "pymol-open-source-whl==3.2.0.3",
+]
+
+[tool.uv]
+package = false
